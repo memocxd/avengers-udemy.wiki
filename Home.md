@@ -1,3 +1,3 @@
 # Bienvenido a la wiki de los avengers
 
-## [instalacion](instalacion)
+## [Instalacion](Instalacion)
